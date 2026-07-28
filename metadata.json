@@ -1,0 +1,6 @@
+{
+  "name": "Finance AI",
+  "description": "Native Android app for personal finance tracking, budget planning, and AI expense analysis via Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
